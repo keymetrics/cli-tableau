@@ -1,3 +1,4 @@
+> **Deprecated**: cli-tableau is no longer maintained and has a known prototype pollution issue (#13). pm2 ships its own fixed copy since pm2@7.1.3. Use [cli-table3](https://github.com/cli-table/cli-table3) instead.
 
 # cli tableau
 
